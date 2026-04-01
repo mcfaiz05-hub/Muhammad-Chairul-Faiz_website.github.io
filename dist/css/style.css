@@ -1,0 +1,454 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    width: 80%;
+    margin-inline: auto;
+}
+
+@media (max-width: 475px) {
+    .container{
+        width: 90%;
+    }
+}
+
+
+
+/* Navbar */
+.navbar {
+    padding: 30px 0 ;
+
+}
+
+.navbar-box{
+    display: flex;
+    justify-content: center;
+} 
+.navbar-box .menu{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+} 
+
+.navbar-box .menu li{
+    list-style-type: none;
+} 
+
+.navbar-box .menu li a{
+    text-decoration: none;
+    color:black;
+} 
+    
+/* Hero */
+
+.hero {
+        margin-block: 70px;
+    }
+
+.hero-box {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 70px;
+    }
+.hero-box {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 70px;
+    }
+
+.hero-box img {
+        width: 300px
+    }
+
+.hero-box h1 {
+        text-align: center;
+        font-weight: 500;
+        font-size: 60px;
+        line-height: 1.3;
+    }
+
+.hero-box h1 span {
+        font-weight: bold;
+        color: #5bfae7;
+}
+
+/* Hero */
+
+header svg{
+    margin-bottom: -10px;
+}
+
+
+  
+ /* Tentang */
+    .tentang{
+        background-color: #000000;
+        padding-block: 50px;
+        color: white;
+    }
+
+.tentang .container > h1{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 40px;
+ }
+
+ .tentang-box .box:nth-child(1){
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 150px;
+    align-items: center;
+    gap: 50px;
+ }
+
+ .tentang-box .box:nth-child(1) img {
+    width: 300px;
+    padding: 10px 10px 0 10px;
+    background-color: #000000;
+    border: 1px solid white;
+    border-radius: 10px;
+    margin-inline: auto;
+ }
+
+ .tentang-box .box:nth-child(1) p{
+    line-height: 2;
+    text-align: justify;
+    margin-bottom: 30px;
+ }
+
+ .tentang-box .box:nth-child(1) p span{
+    font-weight: bold;
+ }
+
+ .tentang-box .box:nth-child(1) a{
+    border: 1px solid white;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+ }
+
+
+ .tentang-box .box:nth-child(1) a:hover{
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
+
+ .tentang-box .tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    margin-top: 30px;
+
+}
+
+.tentang-box .tools .tools-box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid;
+    padding: 1px solid;
+    border-radius: 5px;
+}
+
+.tentang-box .tools .tools-box:hover{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+
+.tentang-box .tools .tools-box img{
+    width: 50px;
+
+}
+
+
+
+@media (max-width: 992px){
+
+    .tentang-box .box:nth-child(1){
+    grid-template-columns: 1fr;
+ }
+
+.tentang-box .box:nth-child(1) div{
+   text-align: center; 
+}
+
+}
+/* Tentang */
+
+/* Proyek */
+
+.proyek{
+    padding-block: 50px;
+
+}
+
+.proyek-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 50px;
+}
+
+.proyek-box .box{
+    padding: 20px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.proyek-box .box img{
+    width: 300px;
+    border-radius: 5px;
+    
+}
+
+.proyek-box .proyek-desc {
+    margin-top: 20px;
+
+}
+.proyek-box .proyek-desc p {
+    line-height: 2;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.proyek-box .proyek-desc .proyek-btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+    
+}
+
+.proyek-box .proyek-desc .proyek-btn a{
+    background-color: #00cba9;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+
+.proyek-box .proyek-desc .proyek-btn a:hover{
+    background-color: #000000;
+
+}
+
+@media (max-width: 768px){
+ .proyek-box {
+    grid-template-columns: 1fr;
+}   
+}
+
+/* Kontak */
+footer{
+     background-color: #000000;
+     margin-top: -10px;
+     padding: 20px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     color: white;
+}
+
+footer span{
+    font-weight: bold;
+}
+
+footer .social{
+    display: flex;
+    gap: 20px;
+}
+
+footer .social a{
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+
+}
+
+@media (max-width: 768px) {
+ footer {
+     flex-direction: column-reverse; 
+     gap: 20px; 
+}
+}
+/* Kontak */
+
+/* Scrool Top UP */
+    .scroll-up{
+        position: fixed;
+        bottom: -50px;
+        right: 40px;
+        background-color: #00cba9;
+        width: 50px;
+        height: 50px;
+        border-radius: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        cursor: pointer;
+        opacity: 0;
+        transition: all 0.3s ease;
+    }
+
+.scroll-up.scroll-active {
+    bottom: 40px;
+    opacity: 1;
+
+}
+
+.scroll-up:hover{
+    background-color: #00d6b2;
+}
+
+.scroll-up a {
+    color: white;
+}
+
+@media (max-width: 475px) {
+    .scroll-up {
+        right: 20px;
+    }
+}
+
+
+/* Scrool Top UP */
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Warna nama */
+#element {
+    color: #ff7de1;
+    font-weight: bold;
+}
+#element {
+    color: #ff7de1;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #00cba9);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+}
+
+/* Animasi gerak */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.hero h1 {
+    color: white;
+}
+#element {
+    color: #00ffd5;
+    text-shadow: 0 0 15px rgba(0, 255, 213, 0.7);
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: #00ffd5;
+    filter: blur(150px);
+    opacity: 0.3;
+    top: 20%;
+    left: 10%;
+}
+.hero-box img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00ffd5;
+    box-shadow: 0 0 25px rgba(0, 255, 213, 0.5);
+    transition: 0.3s;
+}
+
+.hero-box img:hover {
+    transform: scale(1.05);
+}
+
+/* Judul */
+.hero-title {
+    text-align: center;
+    font-size: 60px;
+    color: white;
+}
+
+/* Huruf */
+.text-pop span {
+    display: inline-block;
+    opacity: 0;
+    transform: scale(0);
+    animation: popLetter 3s infinite;
+    color: #00c6ff;
+    text-shadow: 0 0 10px rgba(68, 0, 255, 0.7);
+}
+
+/* Delay tiap huruf */
+.text-pop span:nth-child(1) { animation-delay: 0.1s; }
+.text-pop span:nth-child(2) { animation-delay: 0.2s; }
+.text-pop span:nth-child(3) { animation-delay: 0.3s; }
+.text-pop span:nth-child(4) { animation-delay: 0.4s; }
+.text-pop span:nth-child(5) { animation-delay: 0.5s; }
+.text-pop span:nth-child(6) { animation-delay: 0.6s; }
+.text-pop span:nth-child(7) { animation-delay: 0.7s; }
+.text-pop span:nth-child(8) { animation-delay: 0.8s; }
+.text-pop span:nth-child(9) { animation-delay: 0.9s; }
+.text-pop span:nth-child(10){ animation-delay: 1s; }
+.text-pop span:nth-child(11){ animation-delay: 1.1s; }
+.text-pop span:nth-child(12){ animation-delay: 1.2s; }
+.text-pop span:nth-child(13){ animation-delay: 1.3s; }
+.text-pop span:nth-child(14){ animation-delay: 1.4s; }
+.text-pop span:nth-child(15){ animation-delay: 1.5s; }
+.text-pop span:nth-child(16){ animation-delay: 1.6s; }
+.text-pop span:nth-child(17){ animation-delay: 1.7s; }
+.text-pop span:nth-child(18){ animation-delay: 1.8s; }
+.text-pop span:nth-child(19){ animation-delay: 1.9s; }
+.text-pop span:nth-child(20){ animation-delay: 2s; }
+
+/* Animasi mantul looping */
+@keyframes popLetter {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    20% {
+        transform: scale(1.4);
+        opacity: 1;
+    }
+    40% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
